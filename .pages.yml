@@ -1,0 +1,89 @@
+media:
+  - name: images
+    label: Images
+    input: media
+    output: /media
+
+content:
+  - name: home
+    label: Home page
+    type: file
+    path: data/home.json
+    format: json
+    fields:
+      - { name: eyebrow, label: Small introduction, type: string }
+      - { name: headline, label: Main heading, type: string }
+      - { name: highlight, label: Highlighted heading, type: string }
+      - { name: intro, label: Homepage introduction, type: text }
+      - { name: purpose_heading, label: Purpose heading, type: string }
+      - { name: purpose_paragraph_1, label: Purpose paragraph 1, type: rich-text }
+      - { name: purpose_paragraph_2, label: Purpose paragraph 2, type: rich-text }
+      - { name: focus_heading, label: Advocacy focus heading, type: string }
+      - { name: focus_intro, label: Advocacy focus introduction, type: text }
+      - { name: principle_quote, label: Featured quote, type: text }
+      - { name: closing_heading, label: Contact section heading, type: string }
+      - { name: closing_text, label: Contact section text, type: text }
+
+  - name: about
+    label: About Tyler
+    type: file
+    path: data/about.json
+    format: json
+    fields:
+      - { name: page_title, label: Page title, type: string }
+      - { name: page_subtitle, label: Page introduction, type: text }
+      - { name: section_1_heading, label: Section 1 heading, type: string }
+      - { name: section_1_body, label: Section 1 text, type: rich-text }
+      - { name: section_2_heading, label: Section 2 heading, type: string }
+      - { name: section_2_body, label: Section 2 text, type: rich-text }
+      - { name: section_3_heading, label: Section 3 heading, type: string }
+      - { name: section_3_body, label: Section 3 text, type: rich-text }
+
+  - name: advocacy
+    label: Advocacy
+    type: file
+    path: data/advocacy.json
+    format: json
+    fields:
+      - { name: page_title, label: Page title, type: string }
+      - { name: page_subtitle, label: Page introduction, type: text }
+      - { name: section_1_heading, label: Section 1 heading, type: string }
+      - { name: section_1_body, label: Section 1 text, type: rich-text }
+      - { name: section_2_heading, label: Section 2 heading, type: string }
+      - { name: section_2_body, label: Section 2 text, type: rich-text }
+      - { name: section_3_heading, label: Section 3 heading, type: string }
+      - { name: section_3_body, label: Section 3 text, type: rich-text }
+      - { name: section_4_heading, label: Section 4 heading, type: string }
+      - { name: section_4_body, label: Section 4 text, type: rich-text }
+      - { name: notice, label: Important notice, type: text }
+
+  - name: work
+    label: My Work
+    type: file
+    path: data/work.json
+    format: json
+    fields:
+      - { name: page_title, label: Page title, type: string }
+      - { name: page_subtitle, label: Page introduction, type: text }
+      - { name: section_1_heading, label: Section 1 heading, type: string }
+      - { name: section_1_body, label: Section 1 text, type: rich-text }
+      - { name: section_2_heading, label: Section 2 heading, type: string }
+      - { name: section_2_body, label: Section 2 text, type: rich-text }
+      - { name: notice, label: Publications notice, type: text }
+
+  - name: contact
+    label: Contact
+    type: file
+    path: data/contact.json
+    format: json
+    fields:
+      - { name: page_title, label: Page title, type: string }
+      - { name: page_subtitle, label: Page introduction, type: text }
+      - { name: email, label: Contact email address, type: string }
+      - { name: section_1_heading, label: Section 1 heading, type: string }
+      - { name: section_1_body, label: Section 1 text, type: text }
+      - { name: section_2_heading, label: Section 2 heading, type: string }
+      - { name: section_2_body, label: Section 2 text, type: rich-text }
+      - { name: privacy_notice, label: Privacy notice, type: text }
+      - { name: section_3_heading, label: Section 3 heading, type: string }
+      - { name: section_3_body, label: Section 3 text, type: text }
