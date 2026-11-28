@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Tyler Bisset Advocacy is an independent advocacy platform led by Tyler Bisset, focused on listening to lived experience, raising awareness and encouraging accountability.">
+  <title>Tyler Bisset Advocacy | Independent Advocacy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#111;--charcoal:#202020;--muted:#666;--line:#e8e8e8;--paper:#fff;--soft:#f5f5f3;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",Arial,sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+    .topline{height:5px;background:var(--ink)}header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;flex-direction:column;line-height:1.05;letter-spacing:.11em;font-family:Manrope,sans-serif;font-weight:800;font-size:15px}.brand small{font:600 9px "DM Sans",sans-serif;letter-spacing:.28em;color:#777;margin-top:7px}
+    .links{display:flex;align-items:center;gap:27px;font-size:12px;font-weight:600;color:#444}.links a:hover,.links a.active{color:#000}.nav-cta{border:1px solid #111;padding:11px 16px!important;color:#111!important;transition:.2s}.nav-cta:hover{background:#111;color:#fff!important}
+    .menu{display:none;background:none;border:1px solid var(--line);padding:9px 12px;font:600 12px inherit}
+    .hero{background:#111;color:#fff;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:560px;height:560px;border:1px solid #383838;border-radius:50%;right:-140px;top:-210px;box-shadow:0 0 0 65px #171717,0 0 0 130px #141414;opacity:.8}
+    .hero-inner{position:relative;z-index:1;padding:112px 0 118px;max-width:850px}.eyebrow{font-size:10px;letter-spacing:.25em;text-transform:uppercase;font-weight:700;color:#aaa}.hero h1{font:600 clamp(43px,7vw,82px)/1.04 Manrope,sans-serif;letter-spacing:-.055em;margin:25px 0 24px;max-width:850px}.hero h1 span{color:#a9a9a9}.hero p{font-size:17px;color:#c6c6c6;max-width:590px;margin:0 0 34px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 19px;font-size:12px;font-weight:700;letter-spacing:.02em;border:1px solid #fff;transition:.2s}.btn.light{background:#fff;color:#111}.btn.light:hover{background:#ddd}.btn.outline{color:#fff;border-color:#555}.btn.outline:hover{border-color:#fff}
+    .intro{padding:92px 0;display:grid;grid-template-columns:.7fr 1.3fr;gap:80px}.section-label{font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:#777}.intro h2,.section-head h2{font:600 clamp(30px,4vw,48px)/1.12 Manrope,sans-serif;letter-spacing:-.04em;margin:15px 0}.intro-copy{font-size:18px;color:#444;max-width:690px}.intro-copy p{margin:0 0 18px}.text-link{display:inline-block;border-bottom:1px solid #111;padding-bottom:5px;font-size:12px;font-weight:700;margin-top:12px}
+    .dark-band{background:var(--soft);padding:78px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:34px}.section-head p{max-width:390px;color:#666;font-size:14px;margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:#fff;border:1px solid #e7e7e7;padding:28px;min-height:230px;display:flex;flex-direction:column;justify-content:space-between}.num{font-size:10px;letter-spacing:.2em;color:#888}.card h3{font:700 21px Manrope,sans-serif;letter-spacing:-.03em;margin:35px 0 9px}.card p{font-size:13px;color:#666;margin:0}.arrow{font-size:18px;margin-top:20px}
+    .statement{background:#171717;color:#fff;padding:88px 0}.statement blockquote{font:500 clamp(28px,4vw,46px)/1.2 Manrope,sans-serif;letter-spacing:-.04em;max-width:900px;margin:22px 0 0}.statement blockquote span{color:#929292}
+    .about{padding:90px 0;display:grid;grid-template-columns:1fr 1fr;gap:70px}.about h2{font:600 40px/1.12 Manrope,sans-serif;letter-spacing:-.04em;margin:14px 0}.about p{color:#555;font-size:15px}.principles{border-top:1px solid var(--line)}.principle{padding:18px 0;border-bottom:1px solid var(--line);display:flex;gap:24px}.principle b{font-size:11px;color:#888;min-width:25px}.principle span{font-weight:600;font-size:14px}
+    .contact{background:#f5f5f3;padding:78px 0}.contact-inner{display:flex;justify-content:space-between;align-items:center;gap:35px}.contact h2{font:600 clamp(32px,4vw,48px)/1.1 Manrope,sans-serif;letter-spacing:-.04em;margin:12px 0}.contact p{color:#666;max-width:520px}.contact .btn{background:#111;color:#fff;border-color:#111;white-space:nowrap}.contact .btn:hover{background:#333}
+    footer{background:#111;color:#fff;padding:34px 0}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:25px}.footer-brand{font:800 13px Manrope,sans-serif;letter-spacing:.12em}.footer-brand small{display:block;color:#888;font:600 9px "DM Sans",sans-serif;letter-spacing:.25em;margin-top:6px}.footer-note{font-size:11px;color:#999;text-align:right}
+    .page-intro{background:#111;color:#fff;padding:76px 0 82px}.page-intro h1{font:600 clamp(42px,6vw,68px)/1.05 Manrope,sans-serif;letter-spacing:-.05em;margin:18px 0}.page-intro p{color:#c4c4c4;max-width:650px;font-size:16px}.content{padding:70px 0 100px;max-width:850px}.content h2{font:700 25px Manrope,sans-serif;letter-spacing:-.03em;margin:40px 0 12px}.content p,.content li{color:#555;font-size:15px}.content ul{padding-left:20px}.notice{background:#f5f5f3;border-left:3px solid #222;padding:18px 22px;margin:28px 0;color:#555;font-size:13px}
+    @media(max-width:800px){.links{display:none;position:absolute;top:82px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:20px 24px;flex-direction:column;align-items:flex-start;gap:18px}.links.open{display:flex}.menu{display:block}.intro,.about{grid-template-columns:1fr;gap:28px;padding:65px 0}.cards{grid-template-columns:1fr}.card{min-height:190px}.section-head,.contact-inner{align-items:flex-start;flex-direction:column}.hero-inner{padding:85px 0}.hero:after{right:-390px}.footer-row{align-items:flex-start;flex-direction:column}.footer-note{text-align:left}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body>
+<div class="topline"></div>
+<header><div class="wrap nav">
+  <a class="brand" href="index.html">TYLER BISSET<small>ADVOCACY</small></a>
+  <button class="menu" aria-label="Toggle navigation" aria-expanded="false">MENU</button>
+  <nav class="links" aria-label="Main navigation">
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="advocacy.html">Advocacy</a><a href="work.html">My Work</a><a href="contact.html" class="nav-cta">Contact</a>
+  </nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-inner">
+  <div class="eyebrow">Independent advocacy · Led by Tyler Bisset</div>
+  <h1>Making experiences heard. <span>Encouraging change.</span></h1>
+  <p>An independent advocacy platform focused on listening to lived experience, raising awareness and encouraging accountability.</p>
+  <div class="actions"><a class="btn light" href="advocacy.html">Explore the advocacy</a><a class="btn outline" href="about.html">About Tyler</a></div>
+</div></section>
+<section class="wrap intro">
+  <div><div class="section-label">The purpose</div><h2>People deserve to be heard.</h2></div>
+  <div class="intro-copy"><p>Tyler Bisset Advocacy is an independent platform led by Tyler Bisset. It exists to bring attention to issues that matter, make space for lived experience and contribute to conversations about fairness, support and accountability.</p><p>This is personal, independent work. It is grounded in the belief that listening to people with firsthand experience is essential to understanding what needs to change.</p><a class="text-link" href="about.html">Learn more about Tyler →</a></div>
+</section>
+<section class="dark-band"><div class="wrap">
+  <div class="section-head"><div><div class="section-label">Areas of focus</div><h2>What the advocacy is about.</h2></div><p>Work shaped by real experiences, careful listening and a commitment to constructive public discussion.</p></div>
+  <div class="cards">
+    <a class="card" href="advocacy.html"><div class="num">01 / LIVED EXPERIENCE</div><div><h3>Listening to people</h3><p>Recognising the value of firsthand experiences and making room for people to be heard.</p><div class="arrow">↗</div></div></a>
+    <a class="card" href="advocacy.html"><div class="num">02 / AWARENESS</div><div><h3>Raising awareness</h3><p>Bringing public attention to issues that can otherwise remain unseen or misunderstood.</p><div class="arrow">↗</div></div></a>
+    <a class="card" href="advocacy.html"><div class="num">03 / ACCOUNTABILITY</div><div><h3>Encouraging change</h3><p>Supporting informed discussion, transparency and constructive accountability.</p><div class="arrow">↗</div></div></a>
+  </div>
+</div></section>
+<section class="statement"><div class="wrap"><div class="section-label">A guiding principle</div><blockquote>“A person's experience deserves to be taken seriously — <span>especially when it challenges what others expect to hear.</span>”</blockquote></div></section>
+<section class="wrap about">
+  <div><div class="section-label">Independent by nature</div><h2>One voice. A wider purpose.</h2><p>Tyler Bisset Advocacy is led by Tyler. It is not presented as a large institution or an independent charity. It is a platform for Tyler's advocacy work and public voice, with the possibility of others contributing or supporting projects in the future.</p><a class="text-link" href="about.html">More about the approach →</a></div>
+  <div class="principles"><div class="principle"><b>01</b><span>Listen before reaching conclusions</span></div><div class="principle"><b>02</b><span>Respect people's experiences and perspectives</span></div><div class="principle"><b>03</b><span>Be honest about what is known and what is not</span></div><div class="principle"><b>04</b><span>Keep advocacy independent and constructive</span></div></div>
+</section>
+<section class="contact"><div class="wrap contact-inner"><div><div class="section-label">Start a conversation</div><h2>Have something to share?</h2><p>For enquiries, media requests or to get in touch about the advocacy work, use the contact page.</p></div><a class="btn" href="contact.html">Get in touch ↗</a></div></section>
+</main>
+<footer><div class="wrap footer-row"><div class="footer-brand">TYLER BISSET<small>ADVOCACY</small></div><div class="footer-note">Independent advocacy led by Tyler Bisset.<br>© <span id="year"></span> Tyler Bisset Advocacy</div></div></footer>
+<script>
+  const menu=document.querySelector('.menu'),links=document.querySelector('.links');
+  menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
+  document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
